@@ -1,0 +1,17 @@
+<resources>
+    <!-- Màu hồng pastel nhẹ nhàng hơn -->
+    <color name="colorPrimary">#FFB3D9</color>          <!-- Hồng pastel nhẹ -->
+    <color name="colorPrimaryVariant">#FFC7E3</color>   <!-- Hồng pastel rất nhẹ -->
+    <color name="pastel_pink_light">#FFE5F1</color>     <!-- Hồng pastel siêu nhẹ -->
+    <color name="pastel_pink_dark">#FF91C7</color>      <!-- Hồng pastel vừa -->
+    <color name="pastel_purple">#E8D5F2</color>         <!-- Tím pastel nhẹ -->
+    <color name="pastel_peach">#FFE4D0</color>          <!-- Peach pastel -->
+    <color name="pastel_mint">#D5F2E8</color>           <!-- Mint pastel -->
+    <color name="pastel_lavender">#E8E0F5</color>       <!-- Lavender pastel -->
+    <color name="pastel_gray">#F9F7FB</color>           <!-- Nền sáng nhẹ -->
+    <color name="text_primary">#5A4A6B</color>
+    <color name="text_secondary">#999999</color>
+    <color name="white">#FFFFFF</color>
+    <color name="delete_red">#E57373</color>
+    <color name="success_green">#81C784</color>
+</resources>
